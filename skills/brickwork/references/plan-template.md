@@ -1,6 +1,6 @@
 # plan.md template
 
-Create as `plans/brickwork/plan.md`. Chapter result files use the second template at the bottom.
+Create as `brickwork/plan.md`. Chapter result files use the second template at the bottom.
 
 ---
 
@@ -82,7 +82,7 @@ Status: `new` · `changed` · `done` · `temporary` · `removed`
 
 # chapter-<n>.md template
 
-Create as `plans/brickwork/chapter-<n>.md` when chapter n starts. No status or commit here: those live in the `plan.md` Chapters table.
+Create as `brickwork/chapter-<n>.md` when chapter n starts. No status or commit here: those live in the `plan.md` Chapters table.
 
 ```
 # Chapter <n>: <title>

@@ -12,7 +12,7 @@ One chapter per invocation. **Never implement without explicit approval.** Plann
 
 ## Skills
 
-Invoke installed skills using the Skill tool when useful. Their output feeds this workflow; all state lives in `plans/brickwork/`.
+Invoke installed skills using the Skill tool when useful. Their output feeds this workflow; all state lives in `brickwork/`.
 
 | Phase | Skill | Purpose |
 |-------|-------|---------|
@@ -31,7 +31,7 @@ Use brainstorming and writing-plans for substantial planning. Use other planning
 One brickwork directory per branch, committed on that branch. Delete it when the work is done (section E).
 
 ```
-plans/brickwork/
+brickwork/
   plan.md            # main file: destination, scope, decisions, open decisions, chapters (spec + status), Change Map
   chapter-<n>.md     # result record of chapter n: deviations and handoffs. Created when the chapter starts.
   finding-<topic>.md # research or prototype output. Optional. Linked from Decisions.
@@ -45,7 +45,7 @@ Every session:
 
 1. Read the `angular-developer` skill first.
 2. Run `git rev-parse --show-toplevel` and `git branch --show-current`.
-3. Look for `plans/brickwork/plan.md`.
+3. Look for `brickwork/plan.md`.
    - Missing → section A.
    - Present → its `**Branch:**` header must equal the current branch exactly. If not (for example, the directory was inherited from a parent branch), stop and ask. Never work from another branch's plan.
 4. Read `plan.md`, especially Decisions and Open decisions, then the latest `chapter-<n>.md` handoff.
@@ -72,7 +72,7 @@ Every session:
    - UI chapters include `How to test in UI`.
    - Skip the skeleton for features without UI.
 7. Present the complete plan, decisions, assumptions, and open questions. Wait for explicit planning approval.
-8. Only after approval, create `plans/brickwork/plan.md` with status `ready` and all chapters `todo`. Load `references/plan-template.md`. Copy each resolved decision into `## Decisions`, linking its `finding-*.md` or Wayfinder ticket as the source.
+8. Only after approval, create `brickwork/plan.md` with status `ready` and all chapters `todo`. Load `references/plan-template.md`. Copy each resolved decision into `## Decisions`, linking its `finding-*.md` or Wayfinder ticket as the source.
 9. Stop. Do not implement.
 
 ### B. Existing plan → Resume
@@ -111,7 +111,7 @@ Enter only after explicit approval of that chapter.
 If verification fails: keep `in-progress`, record the failure in the handoff, stop.
 
 **Change Map rules:**
-- Add or update a row for every file touched. Take the list from `git status --short` and `git diff --stat`, not from memory. Do not list `plans/brickwork/` files.
+- Add or update a row for every file touched. Take the list from `git status --short` and `git diff --stat`, not from memory. Do not list `brickwork/` files.
 - Redraw the brick graph if bricks were added, connected, or removed.
 - Mark temporary files (mocks, demo scaffolding) as `temporary`. The final chapter must clear every `temporary` row.
 - The map reflects the current state, not history. History lives in chapter files and git.
@@ -131,5 +131,5 @@ Write at chapter end, on failure, or when interrupted. Add to the chapter's `cha
 When all chapters are `done`:
 
 1. Verify the Change Map has no `temporary` rows and every `done` chapter has a commit hash (backfill from `git log`).
-2. Report completion. Ask for explicit approval to delete `plans/brickwork/`. Do not delete without it.
+2. Report completion. Ask for explicit approval to delete `brickwork/`. Do not delete without it.
 3. After approval, delete the directory (`git rm -r` if tracked, otherwise `rm -r`). Do not commit unless the user asks. History stays in git.

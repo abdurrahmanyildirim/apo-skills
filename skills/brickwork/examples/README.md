@@ -6,7 +6,7 @@ Not loaded by the skill at runtime. Use to re-test the skill after editing `SKIL
 
 1. In a scratch Angular repo: `git checkout -b feature/pricing-page`
 2. Run `/apo:brickwork` and play the steps in [scenario.md](scenario.md).
-3. Compare `plans/brickwork/` with the matching folder in [expected/](expected/).
+3. Compare `brickwork/` with the matching folder in [expected/](expected/).
 
 ## Compare, don't diff exactly
 
@@ -14,7 +14,7 @@ Wording differs between runs. Check structure:
 
 | Check | After planning | After ch. 1 | Interrupted ch. 2 |
 |-------|:-:|:-:|:-:|
-| Files live in `plans/brickwork/` (`plan.md`, `chapter-<n>.md`) | ✔ | ✔ | ✔ |
+| Files live in `brickwork/` (`plan.md`, `chapter-<n>.md`) | ✔ | ✔ | ✔ |
 | `**Branch:**` header matches branch exactly | ✔ | ✔ | ✔ |
 | All chapters `todo`, commit `–` | ✔ | | |
 | Chapter 1 is a skeleton (route, shell, mock) | ✔ | ✔ | ✔ |

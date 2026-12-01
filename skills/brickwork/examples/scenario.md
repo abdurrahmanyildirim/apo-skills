@@ -7,7 +7,7 @@ Repo: Angular app. Branch: `feature/pricing-page`. No existing plan.
 **User:** `/apo:brickwork`, then: "I need a pricing page with three plan cards (name, price, features list, CTA button). Prices come from an API later; mock for now. Monthly/yearly toggle."
 
 **Expected agent behavior:**
-- Reads `angular-developer` skill, runs `git rev-parse --show-toplevel`, `git branch --show-current`, finds no `plans/brickwork/plan.md`.
+- Reads `angular-developer` skill, runs `git rev-parse --show-toplevel`, `git branch --show-current`, finds no `brickwork/plan.md`.
 - Asks batched questions (completion criteria, non-goals, yearly discount rule, API shape, routing).
 - Inspects existing code/docs before proposing bricks.
 - Presents full plan, decisions, assumptions, open questions. **Waits.**
@@ -15,14 +15,14 @@ Repo: Angular app. Branch: `feature/pricing-page`. No existing plan.
 
 **User:** answers questions; "approved".
 
-**Expected:** creates `plans/brickwork/plan.md` (see [expected/01-after-planning/](expected/01-after-planning/)). No `chapter-<n>.md` yet. Stops. No implementation.
+**Expected:** creates `brickwork/plan.md` (see [expected/01-after-planning/](expected/01-after-planning/)). No `chapter-<n>.md` yet. Stops. No implementation.
 
 ## Step 2: Resume + approve chapter 1
 
 **User (new session):** `/apo:brickwork`
 
 **Expected agent behavior:**
-- Finds `plans/brickwork/plan.md` and checks its `**Branch:**` header against the current branch.
+- Finds `brickwork/plan.md` and checks its `**Branch:**` header against the current branch.
 - Summarizes destination and chapter statuses.
 - Checks Change Map and handoff against files/git (nothing yet, so nothing to report).
 - Selects chapter 1, presents goal, tasks, acceptance, verification, UI test steps.
@@ -80,7 +80,7 @@ Same repo and branch, no existing plan. Use this to test the fog gate (SKILL.md 
 
 **User:** "approved".
 
-**Expected:** creates `plans/brickwork/plan.md` with `Status: planning`, an Open decisions table, and no chapters. Stops. No implementation.
+**Expected:** creates `brickwork/plan.md` with `Status: planning`, an Open decisions table, and no chapters. Stops. No implementation.
 
 ### Step F2: Work a decision
 
